@@ -15,7 +15,11 @@ A simple college class timetable created using HTML.
 ## Technologies Used
 - HTML
 
-https://github.com/user-attachments/assets/aeaa91b6-fcef-4677-b9b2-10706a956719
+
+
+https://github.com/user-attachments/assets/df222623-ebaf-4e5b-882a-f25980e75a07
+
+
 
 
 ## How to Run
